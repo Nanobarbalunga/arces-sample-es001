@@ -75,8 +75,34 @@ img{
    text-decoration: underline;
 }
  
+/* Main */
+.image-land {
+   max-height: 300px;
+   overflow-y: hidden;
+}
 
+.content h2{
+   text-align: center;
+   font-family: sans-serif;
+   color: var(--color-surface);
+}
 
+.content .container{
+   display: flex;
+   direction: column;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+}
+
+.card{
+   border: 1px #222 solid;
+   border-radius: 10px;
+   box-shadow: 0 2px 2px var(--color-surface-trasparent);
+   margin: 1rem;
+   padding: 1rem;
+   width: 300px;
+}
 
 
 .content-wrap{}
